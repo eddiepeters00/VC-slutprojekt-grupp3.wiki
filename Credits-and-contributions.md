@@ -58,3 +58,13 @@ _Implemented a progressbar with html and css_
     }
 }
 ```
+
+### Elias
+_Implemented a sound-feature when the user clicks on the send-button_
+
+**JS**
+```js
+const audio = new Audio("https://www.fesliyanstudios.com/play-mp3/779");
+audio.play();
+```
+
