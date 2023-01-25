@@ -3,12 +3,12 @@
 ## OG-gang
 ### Eddie Peters
 ### Anna Sundberg
-### Louise
-### Signe
+### Louise Kanizsai Ståhl
+### Signe Lindström
 
 
 ## Contributions from other groups
-### Soraya
+### Sorayya Ahmadi
 _Implemented a progressbar with html and css_
 
 **HTML**
@@ -59,7 +59,7 @@ _Implemented a progressbar with html and css_
 }
 ```
 
-### Elias
+### Elias Khayyati
 _Implemented a sound-feature when the user clicks on the send-button_
 
 **JS**
