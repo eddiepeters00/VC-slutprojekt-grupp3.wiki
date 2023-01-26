@@ -127,5 +127,50 @@ onValue(ref(db, '/'), (snapshot) => {
 });
 ```
 
+### Oscar Lundin
+_Implemented an garfield-animation. Garfield-animation appears when a message with the text "garfield" is sent._
+
+**HTML**
+```html
+    <img src="images/garfAppear.png" alt="hot garf" id="garf">
+```
+
+**CSS**
+```css
+#garf {
+    display: none;
+    height: 150px;
+    position: absolute;
+    top: 40px; left: 40px;
+  }
+```
+
+**JS**
+```js
+let garfAnimation = anime({
+    targets: '#garf',
+    delay: 200,
+    keyframes: [
+      {translateY: '24'},
+      {translateX: '-45'},
+      {rotate: '75'},
+      {translateY: '1000'},
+      {opacity: 0},
+    ],
+    autoplay: false,
+    })
+    
+function garfAppear() {
+    if (document.getElementById('message-input').value.indexOf("garfield") > -1) {
+          console.log('garfield') 
+          let garfield = document.getElementById('garf')
+          garfield.style.display= "block"
+          garfAnimation.play();     
+        }else{
+          document.getElementById('garf').style.display = "none"
+        }
+}
+```
+
 
 
