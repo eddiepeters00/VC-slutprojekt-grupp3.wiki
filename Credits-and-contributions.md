@@ -171,6 +171,25 @@ function garfAppear() {
         }
 }
 ```
+### MGritt
+_Implemented a spin-feature. When a message-card is clicked, the card spins 360deg._
 
+**CSS**
+```css
+.spinMessage {
+    transform: rotate(360deg);
+    transition: 300ms ease all;
+}
+```
+
+**JS**
+```js
+for (let i = 0; i < messageCards.length; i++) {
+    messageCards[i].addEventListener('click', function(){
+        console.log('adding');
+        messageCards[i].classList.add('spinMessage');
+    })
+}
+```
 
 
