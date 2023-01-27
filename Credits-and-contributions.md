@@ -1,13 +1,4 @@
 # Credits
-
-## OG-gang
-### Eddie Peters
-### Anna Sundberg
-### Louise Kanizsai Ståhl
-### Signe Lindström
-
-
-## Contributions from other groups
 ### Sorayya Ahmadi
 _Implemented a progressbar with html and css_
 
@@ -192,4 +183,238 @@ for (let i = 0; i < messageCards.length; i++) {
 }
 ```
 
+### Ali Khan
+_Implemented a header with an about us page and a footer with social media._
 
+**HTML**
+```html
+ <!-- HEADER NAVBAR -->
+    <nav class="navbar">
+        <a class="navbar-link" href="/index.html"><img src="/Nav/Navbar/logo.svg" /></a>
+        <div class="navbar-items">
+            <ul class="link-list">
+                <li class="link-item"><a href="index.html">Home</a></li>
+                <li class="link-item"><a href="/Nav/Navbar/about/about.html">About Us</a></li>
+            </ul>
+
+            <div class="profilbild">
+                <img src="./images/profile/001.png" alt="">
+            </div>
+        </div>
+        <div class="toggle-icon">
+            <img class="open-icon show" src="./images/icons/hamburger-icon.png" alt="hamburger">
+            <img class="close-icon" src="./images/icons/close-icon.png" alt="close">
+        </div>
+    </nav>
+
+ <!-- FOOTER --------->
+        <footer>
+            <ul class="social-icon">
+                <li>
+                    <a href="">
+                        <ion-icon name="call-outline"></ion-icon>
+                    </a>
+                </li>
+                <li>
+                    <a href="mailto:....@hotmail.com">
+                        <ion-icon name="mail-outline"></ion-icon>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://instagram.com">
+                        <ion-icon name="logo-instagram"></ion-icon>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com">
+                        <ion-icon name="logo-facebook"></ion-icon>
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="https://www.google.com/maps/place/Ledebursgatan+5,+211+55+Malmö/@55.5988015,13.0106389,17z/data=!3m1!4b1!4m5!3m4!1s0x4653a159275308af:0xcf60c88a3243e1e2!8m2!3d55.5988015!4d13.0106389">
+                        <ion-icon name="location-outline"></ion-icon>
+                    </a>
+                </li>
+            </ul>
+            <div class="copyright">
+                <p>© 2023 YC. All rights reserved</p>
+            </div>
+        </footer>
+        </div>
+        </div>
+```
+
+
+**CSS**
+```css
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+
+body {
+    background-color: #F5F6FA;
+}
+
+
+
+
+
+/* //NAVBARR______________ */
+.toggle-icon {
+    display: none;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 1rem 3rem;
+    background: #fff;
+}
+
+.navbar-link {
+    width: 105px;
+}
+
+
+.navbar-items {
+    width: 100%;
+    display: flex;
+}
+
+.navbar .link-list {
+    display: flex;
+    gap: 3rem;
+    text-transform: uppercase;
+    margin: auto !important;
+}
+
+.link-list .link-item.active a {
+    color: #007AFF;
+}
+
+.link-list .link-item a:hover {
+    color: #007AFF;
+}
+
+.link-list .link-item a {
+    transition: .3s all;
+    font-weight: 450;
+    font-size: 1.2rem;
+    font-family: poppins;
+    color: #3E3E81;
+}
+
+/* ABOUT */
+
+.wrapper {
+    height: 45vh;
+    width: 100%;
+    background-image: url(../../images/backgrounds/bg2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    justify-content: center;
+}
+
+.about-del-top {
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    margin: 2rem 0;
+}
+
+.about-del {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    margin: 1.875rem;
+    gap: 1rem;
+}
+
+.about-del-top img {
+    width: 30rem;
+    border-radius: 10px;
+
+}
+
+h1 {
+    color: #3E3E81;
+    font-size: 1.8rem;
+    padding-right: 2rem;
+    margin-top: 4rem;
+    text-align: center;
+}
+/* NAvbar and about  */
+
+    .about-del-top img {
+        width: 70%;
+    }
+
+    .about-del {
+        flex-direction: column;
+    }
+
+    footer {
+        flex-direction: column;
+        padding: 4rem 0;
+    }
+}
+
+
+
+
+
+
+/* footer --------------- */
+
+footer {
+    width: 100%;
+    background: linear-gradient(blue, skyblue);
+    padding: 1rem;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    height: 5rem;
+}
+
+footer .social-icon {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+    flex-wrap: wrap;
+}
+
+footer .social-icon li {
+    list-style: none;
+}
+
+footer .social-icon li a {
+    font-size: 2rem;
+    color: #f6f6f6;
+    margin: 0 0.625rem;
+    display: inline-block;
+    transition: 0, 5s;
+}
+
+footer .social-icon li a:hover {
+    transform: translateY(-0.625);
+    color: rgb(192, 12, 12);
+}
+
+.copyright {
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+
+footer p {
+    font-size: .7rem;
+    font-weight: 500;
+    line-height: 1.5rem;
+    margin: auto;
+}
+```
