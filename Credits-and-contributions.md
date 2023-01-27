@@ -182,3 +182,17 @@ for (let i = 0; i < messageCards.length; i++) {
     })
 }
 ```
+
+##Alrik Hue
+_Added more spin to the spin-animation_
+
+**CSS**
+Added css to .spin-message
+```css
+    filter: brightness(2);
+```
+
+**JS**
+```js
+setTimeout(()=> {  messageCards[i].classList.remove('spinMessage')}   ,300);
+```
