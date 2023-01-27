@@ -193,6 +193,7 @@ Added css to .spin-message
 ```
 
 **JS**
+On line 60 in script.js
 ```js
 setTimeout(()=> {  messageCards[i].classList.remove('spinMessage')}   ,300);
 ```
