@@ -183,7 +183,7 @@ for (let i = 0; i < messageCards.length; i++) {
 }
 ```
 
-##Alrik Hue
+## Alrik Hue
 _Added more spin to the spin-animation_
 
 **CSS**
