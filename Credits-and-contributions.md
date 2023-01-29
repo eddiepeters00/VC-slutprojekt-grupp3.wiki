@@ -197,3 +197,36 @@ On line 60 in script.js
 ```js
 setTimeout(()=> {  messageCards[i].classList.remove('spinMessage')}   ,300);
 ```
+
+## Martin Bugner
+_Added styling on the send-message-button_
+
+**CSS**
+```css
+#message-btn {
+    border: 2px solid #422800;
+    border-radius: 30px;
+    box-shadow: #422800 4px 4px 0 0;
+    color: #422800;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 0;
+    text-align: center;
+    text-decoration: none;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    padding-bottom: 1em;
+}
+
+    #message-btn:hover {
+    background-color: #fff;
+  }
+
+  #message-btn:active {
+    box-shadow: #422800 2px 2px 0 0;
+    transform: translate(2px, 2px);
+  }
+```
